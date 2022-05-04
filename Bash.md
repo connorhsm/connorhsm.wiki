@@ -14,3 +14,25 @@ echo "$(timestamp) Hello World"
 
 Output:
 `[2022-05-05_00:41:45] Hello World`
+
+### Check upstream repo for changes
+Thanks for this one Adk <3
+```bash
+#!/bin/bash
+
+repo="${1:-.}"
+
+git -C "$repo" fetch
+test "$(git -C "$repo" rev-parse HEAD)" != "$(git -C "$repo" rev-parse @{upstream})"
+exit $?
+```
+
+Usage:
+If no path is provided, it will default to the cwd.
+```bash
+if ./changes_upstream.sh "./relative/path/to/repo"; then
+  git pull
+fi
+```
+
+
