@@ -1,5 +1,7 @@
 Helpful bash snippets
 
+[Devhints.io/bash](https://devhints.io/bash)
+
 ### Log timestamps
 Originally sourced from [here](https://stackoverflow.com/questions/17066250/create-timestamp-variable-in-bash-script).
 ```bash
