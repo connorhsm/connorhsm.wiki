@@ -3,8 +3,10 @@ Helpful bash snippets
 [Devhints.io/bash](https://devhints.io/bash)
 
 ### Favourite script header
+```bash
 #!/usr/bin/env bash
 set -e
+```
 
 ### Log timestamps
 Originally sourced from [here](https://stackoverflow.com/questions/17066250/create-timestamp-variable-in-bash-script).
