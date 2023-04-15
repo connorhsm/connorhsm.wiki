@@ -2,11 +2,12 @@ Helpful bash snippets
 
 [Devhints.io/bash](https://devhints.io/bash)
 
-### Favourite script header
+### Preferred script header
 ```bash
-#!/usr/bin/env bash
-set -e
+#!/bin/bash
+set -euo pipefail
 ```
+[Reference](https://gist.github.com/mohanpedala/1e2ff5661761d3abd0385e8223e16425)
 
 ### Log timestamps
 Originally sourced from [here](https://stackoverflow.com/questions/17066250/create-timestamp-variable-in-bash-script).
@@ -22,7 +23,6 @@ Output:
 `[2022-05-05_00:41:45] Hello World`
 
 ### Check upstream repo for changes
-Thanks for this one Adk <3
 ```bash
 #!/bin/bash
 
