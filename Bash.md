@@ -24,8 +24,6 @@ Output:
 
 ### Check upstream repo for changes
 ```bash
-#!/bin/bash
-
 repo="${1:-.}"
 
 git -C "$repo" fetch
